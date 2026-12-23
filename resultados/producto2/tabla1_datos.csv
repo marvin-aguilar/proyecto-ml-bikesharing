@@ -1,0 +1,12 @@
+,Tipo,% faltantes,Valores distintos
+estacion,categórica,0.0,4
+anio,numérica,0.0,2
+mes,numérica,0.0,12
+feriado,numérica,0.0,2
+dia_semana,numérica,0.0,7
+dia_laborable,numérica,0.0,2
+clima,categórica,0.0,3
+temperatura_c,numérica,0.0,490
+sensacion_termica_c,numérica,0.0,521
+humedad_pct,numérica,0.0,393
+viento_kmh,numérica,0.0,426

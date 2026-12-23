@@ -1,0 +1,9 @@
+,Hiperparámetros
+Línea base,alpha=0.1
+k-NN,"n_neighbors=7, weights=distance"
+SVM RBF,"C=1e+04, gamma=0.03162"
+Árbol podado,"ccp_alpha=0.007915, max_depth=8, min_samples_leaf=19"
+Random forest,"max_features=0.5133, min_samples_leaf=4"
+Gradient boosting (HistGB),"l2_regularization=0.2693, learning_rate=0.03174, max_leaf_nodes=46, min_samples_leaf=22"
+XGBoost,"colsample_bytree=0.55, learning_rate=0.06937, max_depth=6, min_child_weight=7.725, reg_lambda=2.607, subsample=0.6082"
+LightGBM,"colsample_bytree=0.6294, learning_rate=0.1203, min_child_samples=6, num_leaves=13, reg_lambda=0.2605, subsample=0.8271"
